@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:57:58+00:00",
+  "updated": "2026-12-09T00:04:25+00:00",
   "sources": [
     {
       "id": "hempsupporter",
@@ -42,7 +42,7 @@
           "publisher": null
         }
       ],
-      "fetched": "2026-12-08T02:57:58+00:00",
+      "fetched": "2026-12-09T00:04:25+00:00",
       "ok": true
     },
     {
@@ -50,13 +50,6 @@
       "name": "Google News: “hempcrete”",
       "site": "https://news.google.com/search?q=hempcrete",
       "items": [
-        {
-          "title": "Hempcrete Market to Reach USD 77.9 Million by 2036 at 12.0% CAGR, Reports Future Market Insights - EIN News",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOExEdmcybkZzaWYxUXhMQ0xPSEo3dWxxMERDVkdxbHBZY3piQ1VuclMxY2NXRDBzU3hldmxYR3RXWjVnenhvUmYzRWllRnNUZF83WW5SWGlLcW12Zy1GN2lfWW5Yai1RTzh4R3ZzUHI0YkE3UC1nVGd0UzVhc0dLcjVCVmZHamY4R0dVYXVJRmNFeXBDRkxRT05fcklQSmN2eHZLcGF6MHRQVm5Qa1FzY1hvcGJlQ2tIRHRoVVM4MlhINFExTE85eGFGQkdoWC00dEE?oc=5",
-          "date": "2026-12-07T12:18:00+00:00",
-          "summary": "",
-          "publisher": "EIN News"
-        },
         {
           "title": "The country’s first integrated hempcrete operation hits a roadblock as it explores new avenues for impact - The Architect’s Newspaper",
           "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUjB1MlM4V2JCZkh4X2RuRXdTdVI0T0Y4RHNvR0hmODR5ZnNBekpJOGtxc2dkWDE4NDdOdHlfTVE2djhfOHkwY3RJOXpjLUZOWUZMV0JJTHdEX2xkd2RtS0F1QU1YdEJzZzUzVm9uRktxOWxsTGNzNlhyOGs3d1ljRjRZQ1Q4ZlJ3MnRXdjVQeXh6eHMwSGE0OUpfMjQydzJ1VnlWMVdjNW94c241c18xdlFLTlVmeW5LbkhWSEhtSFQ2RkNqbm9wU2wxbTF5R05FRFhvbzRR?oc=5",
@@ -84,9 +77,16 @@
           "date": "2026-12-01T06:30:37+00:00",
           "summary": "",
           "publisher": "The Better India"
+        },
+        {
+          "title": "Hempcrete Australia: Could Hemp Replace Bricks? | TGB - The Good Builder",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdmg4R3lORi11WkQtdkNicUpZM19UbG5NcXRSMDQ1aGI0TlZjMnMwT3YzY3Q3elA5QjhBZUExUThhRnBpZjJsWkdCWFlYel93VHpXUFV3NzVQRTBkbkhlSDBIVWxzWFpNaEU3M1FrUzV4MWxIaUZuSmJqeVRheGwtdWtQbjR5TTExVlFhR0ZOSkZ4MkN0czJZVXFlX19JT1I0aWdIUHVhRm1Zc2JmWkIzb09XV2R5aXFxQnBreg?oc=5",
+          "date": "2026-11-12T08:00:00+00:00",
+          "summary": "",
+          "publisher": "The Good Builder"
         }
       ],
-      "fetched": "2026-12-08T02:57:58+00:00",
+      "fetched": "2026-12-09T00:04:25+00:00",
       "ok": true
     },
     {
@@ -127,7 +127,7 @@
       ],
       "fetched": "2026-11-16T22:52:33+00:00",
       "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "r-hemp",
@@ -167,7 +167,7 @@
       ],
       "fetched": "2026-11-16T22:52:33+00:00",
       "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "orgs": [
@@ -192,7 +192,7 @@
           "date": "2026-10-29T16:53:21+00:00"
         }
       ],
-      "fetched": "2026-12-08T02:57:58+00:00",
+      "fetched": "2026-12-09T00:04:25+00:00",
       "ok": true
     },
     {
@@ -216,7 +216,7 @@
           "date": "2026-11-16T17:05:39+00:00"
         }
       ],
-      "fetched": "2026-12-08T02:57:58+00:00",
+      "fetched": "2026-12-09T00:04:25+00:00",
       "ok": true
     },
     {
@@ -240,7 +240,7 @@
           "date": "2023-07-24T13:50:58+00:00"
         }
       ],
-      "fetched": "2026-12-08T02:57:58+00:00",
+      "fetched": "2026-12-09T00:04:25+00:00",
       "ok": true
     },
     {
@@ -264,7 +264,7 @@
           "date": "2026-11-10T02:40:24+00:00"
         }
       ],
-      "fetched": "2026-12-08T02:57:58+00:00",
+      "fetched": "2026-12-09T00:04:25+00:00",
       "ok": true
     },
     {
@@ -288,7 +288,7 @@
           "date": "2025-06-23T00:40:46+00:00"
         }
       ],
-      "fetched": "2026-12-08T02:57:58+00:00",
+      "fetched": "2026-12-09T00:04:25+00:00",
       "ok": true
     },
     {
@@ -312,7 +312,7 @@
           "date": "2024-07-11T14:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-08T02:57:58+00:00",
+      "fetched": "2026-12-09T00:04:25+00:00",
       "ok": true
     },
     {
@@ -336,7 +336,7 @@
           "date": "2026-10-06T15:29:02+00:00"
         }
       ],
-      "fetched": "2026-12-08T02:57:58+00:00",
+      "fetched": "2026-12-09T00:04:25+00:00",
       "ok": true
     },
     {
@@ -370,7 +370,8 @@
         }
       ],
       "fetched": "2026-12-08T02:57:58+00:00",
-      "ok": true
+      "ok": false,
+      "error": "HTTP Error 401: Unauthorized"
     },
     {
       "id": "mhc",
@@ -393,7 +394,7 @@
           "date": "2026-01-12T22:00:39+00:00"
         }
       ],
-      "fetched": "2026-12-08T02:57:58+00:00",
+      "fetched": "2026-12-09T00:04:25+00:00",
       "ok": true
     },
     {
@@ -401,6 +402,11 @@
       "name": "HempToday",
       "site": "https://hemptoday.net/",
       "items": [
+        {
+          "title": "Poland’s Kombinat Konopny earns first quarterly profit as sales of hemp textiles surge",
+          "link": "https://hemptoday.net/polands-kombinat-konopny-earns-first-quarterly-profit-as-sales-of-hemp-textiles-surge/",
+          "date": "2026-12-08T13:17:00+00:00"
+        },
         {
           "title": "Despite challenges, EU emerges as likely world leader in growing hemp for fiber",
           "link": "https://hemptoday.net/despite-challenges-eu-emerges-as-likely-world-leader-in-growing-hemp-for-fiber/",
@@ -410,14 +416,9 @@
           "title": "New South Wales courts hemp investors with a focus on processing and manufacturing",
           "link": "https://hemptoday.net/new-south-wales-courts-hemp-investors-with-a-focus-on-processing-and-manufacturing/",
           "date": "2026-12-03T08:44:13+00:00"
-        },
-        {
-          "title": "Sweden backs $15 million in hemp projects to turn stalks into textiles and walls",
-          "link": "https://hemptoday.net/sweden-backs-15-million-in-hemp-projects-to-turn-stalks-into-textiles-and-walls/",
-          "date": "2026-11-26T13:49:00+00:00"
         }
       ],
-      "fetched": "2026-12-08T02:57:58+00:00",
+      "fetched": "2026-12-09T00:04:25+00:00",
       "ok": true
     },
     {
@@ -441,7 +442,7 @@
           "date": "2026-08-06T04:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-08T02:57:58+00:00",
+      "fetched": "2026-12-09T00:04:25+00:00",
       "ok": true
     }
   ]
