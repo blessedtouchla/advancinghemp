@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T00:04:25+00:00",
+  "updated": "2026-12-10T04:07:49+00:00",
   "sources": [
     {
       "id": "hempsupporter",
@@ -42,7 +42,7 @@
           "publisher": null
         }
       ],
-      "fetched": "2026-12-09T00:04:25+00:00",
+      "fetched": "2026-12-10T04:07:49+00:00",
       "ok": true
     },
     {
@@ -50,6 +50,13 @@
       "name": "Google News: “hempcrete”",
       "site": "https://news.google.com/search?q=hempcrete",
       "items": [
+        {
+          "title": "This Hempcrete Mewshouse in east London could be 2026’s house of the year - Wallpaper*",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZFNubEtIdUJBeS1KdFBJZU9NUm16QlZhbFMwRTBOQjlVMGJiQVJoQ2tYd19uNVJHLWFqLXR0dkxWQzJpWXRhaVp2a0pqUkhZN2Fhd05ieW9Pa0YwMmdXX3UxdWU3YnYzdVJXOEVabWFfSDQtNnVNWXZEcVZzRjVLNkY1Q2kyQVVJVy04TUxrZVd1WVNjTk5kbll2QjJUa1FIaFpERHgxSk80VUoyLXlkazFnUVctM2xuM0VlVFZ0aFZlUQ?oc=5",
+          "date": "2026-12-09T21:00:00+00:00",
+          "summary": "",
+          "publisher": "Wallpaper*"
+        },
         {
           "title": "The country’s first integrated hempcrete operation hits a roadblock as it explores new avenues for impact - The Architect’s Newspaper",
           "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUjB1MlM4V2JCZkh4X2RuRXdTdVI0T0Y4RHNvR0hmODR5ZnNBekpJOGtxc2dkWDE4NDdOdHlfTVE2djhfOHkwY3RJOXpjLUZOWUZMV0JJTHdEX2xkd2RtS0F1QU1YdEJzZzUzVm9uRktxOWxsTGNzNlhyOGs3d1ljRjRZQ1Q4ZlJ3MnRXdjVQeXh6eHMwSGE0OUpfMjQydzJ1VnlWMVdjNW94c241c18xdlFLTlVmeW5LbkhWSEhtSFQ2RkNqbm9wU2wxbTF5R05FRFhvbzRR?oc=5",
@@ -77,16 +84,9 @@
           "date": "2026-12-01T06:30:37+00:00",
           "summary": "",
           "publisher": "The Better India"
-        },
-        {
-          "title": "Hempcrete Australia: Could Hemp Replace Bricks? | TGB - The Good Builder",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdmg4R3lORi11WkQtdkNicUpZM19UbG5NcXRSMDQ1aGI0TlZjMnMwT3YzY3Q3elA5QjhBZUExUThhRnBpZjJsWkdCWFlYel93VHpXUFV3NzVQRTBkbkhlSDBIVWxzWFpNaEU3M1FrUzV4MWxIaUZuSmJqeVRheGwtdWtQbjR5TTExVlFhR0ZOSkZ4MkN0czJZVXFlX19JT1I0aWdIUHVhRm1Zc2JmWkIzb09XV2R5aXFxQnBreg?oc=5",
-          "date": "2026-11-12T08:00:00+00:00",
-          "summary": "",
-          "publisher": "The Good Builder"
         }
       ],
-      "fetched": "2026-12-09T00:04:25+00:00",
+      "fetched": "2026-12-10T04:07:49+00:00",
       "ok": true
     },
     {
@@ -127,7 +127,7 @@
       ],
       "fetched": "2026-11-16T22:52:33+00:00",
       "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "id": "r-hemp",
@@ -167,7 +167,7 @@
       ],
       "fetched": "2026-11-16T22:52:33+00:00",
       "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "error": "HTTP Error 404: Not Found"
     }
   ],
   "orgs": [
@@ -192,7 +192,7 @@
           "date": "2026-10-29T16:53:21+00:00"
         }
       ],
-      "fetched": "2026-12-09T00:04:25+00:00",
+      "fetched": "2026-12-10T04:07:49+00:00",
       "ok": true
     },
     {
@@ -216,7 +216,7 @@
           "date": "2026-11-16T17:05:39+00:00"
         }
       ],
-      "fetched": "2026-12-09T00:04:25+00:00",
+      "fetched": "2026-12-10T04:07:49+00:00",
       "ok": true
     },
     {
@@ -240,7 +240,7 @@
           "date": "2023-07-24T13:50:58+00:00"
         }
       ],
-      "fetched": "2026-12-09T00:04:25+00:00",
+      "fetched": "2026-12-10T04:07:49+00:00",
       "ok": true
     },
     {
@@ -264,7 +264,7 @@
           "date": "2026-11-10T02:40:24+00:00"
         }
       ],
-      "fetched": "2026-12-09T00:04:25+00:00",
+      "fetched": "2026-12-10T04:07:49+00:00",
       "ok": true
     },
     {
@@ -288,7 +288,7 @@
           "date": "2025-06-23T00:40:46+00:00"
         }
       ],
-      "fetched": "2026-12-09T00:04:25+00:00",
+      "fetched": "2026-12-10T04:07:49+00:00",
       "ok": true
     },
     {
@@ -312,7 +312,7 @@
           "date": "2024-07-11T14:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-09T00:04:25+00:00",
+      "fetched": "2026-12-10T04:07:49+00:00",
       "ok": true
     },
     {
@@ -336,7 +336,7 @@
           "date": "2026-10-06T15:29:02+00:00"
         }
       ],
-      "fetched": "2026-12-09T00:04:25+00:00",
+      "fetched": "2026-12-10T04:07:49+00:00",
       "ok": true
     },
     {
@@ -369,9 +369,8 @@
           "date": "2025-11-27T15:28:55+00:00"
         }
       ],
-      "fetched": "2026-12-08T02:57:58+00:00",
-      "ok": false,
-      "error": "HTTP Error 401: Unauthorized"
+      "fetched": "2026-12-10T04:07:49+00:00",
+      "ok": true
     },
     {
       "id": "mhc",
@@ -394,7 +393,7 @@
           "date": "2026-01-12T22:00:39+00:00"
         }
       ],
-      "fetched": "2026-12-09T00:04:25+00:00",
+      "fetched": "2026-12-10T04:07:49+00:00",
       "ok": true
     },
     {
@@ -418,7 +417,7 @@
           "date": "2026-12-03T08:44:13+00:00"
         }
       ],
-      "fetched": "2026-12-09T00:04:25+00:00",
+      "fetched": "2026-12-10T04:07:49+00:00",
       "ok": true
     },
     {
@@ -426,6 +425,11 @@
       "name": "House Agriculture Committee",
       "site": "https://agriculture.house.gov/",
       "items": [
+        {
+          "title": "Chairman Thompson Statement on Farm Bill Commitment from House Leadership",
+          "link": "https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8301",
+          "date": "2026-12-09T05:00:00+00:00"
+        },
         {
           "title": "House and Senate Ag Committee Leaders Release Negotiated Farm Bill",
           "link": "https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8297",
@@ -435,14 +439,9 @@
           "title": "Chairman Thompson Statement on Advancement of Farm Bill from Senate Agriculture Committee",
           "link": "https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8274",
           "date": "2026-09-16T04:00:00+00:00"
-        },
-        {
-          "title": "Chairman Thompson Statement on Failure to Advance Farm Bill in Senate Agriculture Committee",
-          "link": "https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8259",
-          "date": "2026-08-06T04:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-09T00:04:25+00:00",
+      "fetched": "2026-12-10T04:07:49+00:00",
       "ok": true
     }
   ]
