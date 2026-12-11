@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T04:07:49+00:00",
+  "updated": "2026-12-11T06:34:52+00:00",
   "sources": [
     {
       "id": "hempsupporter",
@@ -42,7 +42,7 @@
           "publisher": null
         }
       ],
-      "fetched": "2026-12-10T04:07:49+00:00",
+      "fetched": "2026-12-11T06:34:52+00:00",
       "ok": true
     },
     {
@@ -50,6 +50,13 @@
       "name": "Google News: “hempcrete”",
       "site": "https://news.google.com/search?q=hempcrete",
       "items": [
+        {
+          "title": "Hempcrete Mewshouse Rises From Forest Gate Garage on RIBA House of the Year Shortlist - freeyork",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nbnRXZk9ELWFDSng1QjBpNjNCLWN0a192RFRUaDlZM1dDMVlTSXpkUWs5MXQ5VlNTZzlSMGtCc3F2eXpqckhOZF8ycVR4RWNjbDZDd2h5cHY3cEZpVEdTdlhzaEtUMnhMNmxtMmhB?oc=5",
+          "date": "2026-12-10T22:46:26+00:00",
+          "summary": "",
+          "publisher": "freeyork"
+        },
         {
           "title": "This Hempcrete Mewshouse in east London could be 2026’s house of the year - Wallpaper*",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZFNubEtIdUJBeS1KdFBJZU9NUm16QlZhbFMwRTBOQjlVMGJiQVJoQ2tYd19uNVJHLWFqLXR0dkxWQzJpWXRhaVp2a0pqUkhZN2Fhd05ieW9Pa0YwMmdXX3UxdWU3YnYzdVJXOEVabWFfSDQtNnVNWXZEcVZzRjVLNkY1Q2kyQVVJVy04TUxrZVd1WVNjTk5kbll2QjJUa1FIaFpERHgxSk80VUoyLXlkazFnUVctM2xuM0VlVFZ0aFZlUQ?oc=5",
@@ -77,16 +84,9 @@
           "date": "2026-12-01T11:50:50+00:00",
           "summary": "",
           "publisher": "Canadian Architect"
-        },
-        {
-          "title": "Rs 30 Lakh, Hemp Walls & Solar Power: How This Couple Built a Sustainable Himalayan Home - The Better India",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbkVBMGFQT19DcngxbDdsdEp6YU1jMloxd2J6ZXVMN2lrejR3d2M0OEFXTlBmODNiczc0QnJ2cmpjVzVzOENjcXNJM09DMEtFN0JLclRiOHNzSFZuUk5MeE1BcXVIV3R4c0U4MG5YN1ppVGotUnZNTUNIaWVMRFJTTnozSnk4bGhQQ2hUYXh5VDcwcGVRcFRoMjB3Tndxek56RXBLUFhIN0IxaExrS2RrVw?oc=5",
-          "date": "2026-12-01T06:30:37+00:00",
-          "summary": "",
-          "publisher": "The Better India"
         }
       ],
-      "fetched": "2026-12-10T04:07:49+00:00",
+      "fetched": "2026-12-11T06:34:52+00:00",
       "ok": true
     },
     {
@@ -192,7 +192,7 @@
           "date": "2026-10-29T16:53:21+00:00"
         }
       ],
-      "fetched": "2026-12-10T04:07:49+00:00",
+      "fetched": "2026-12-11T06:34:52+00:00",
       "ok": true
     },
     {
@@ -216,7 +216,7 @@
           "date": "2026-11-16T17:05:39+00:00"
         }
       ],
-      "fetched": "2026-12-10T04:07:49+00:00",
+      "fetched": "2026-12-11T06:34:52+00:00",
       "ok": true
     },
     {
@@ -240,7 +240,7 @@
           "date": "2023-07-24T13:50:58+00:00"
         }
       ],
-      "fetched": "2026-12-10T04:07:49+00:00",
+      "fetched": "2026-12-11T06:34:52+00:00",
       "ok": true
     },
     {
@@ -264,7 +264,7 @@
           "date": "2026-11-10T02:40:24+00:00"
         }
       ],
-      "fetched": "2026-12-10T04:07:49+00:00",
+      "fetched": "2026-12-11T06:34:52+00:00",
       "ok": true
     },
     {
@@ -288,7 +288,7 @@
           "date": "2025-06-23T00:40:46+00:00"
         }
       ],
-      "fetched": "2026-12-10T04:07:49+00:00",
+      "fetched": "2026-12-11T06:34:52+00:00",
       "ok": true
     },
     {
@@ -312,7 +312,7 @@
           "date": "2024-07-11T14:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-10T04:07:49+00:00",
+      "fetched": "2026-12-11T06:34:52+00:00",
       "ok": true
     },
     {
@@ -336,7 +336,7 @@
           "date": "2026-10-06T15:29:02+00:00"
         }
       ],
-      "fetched": "2026-12-10T04:07:49+00:00",
+      "fetched": "2026-12-11T06:34:52+00:00",
       "ok": true
     },
     {
@@ -370,7 +370,8 @@
         }
       ],
       "fetched": "2026-12-10T04:07:49+00:00",
-      "ok": true
+      "ok": false,
+      "error": "HTTP Error 401: Unauthorized"
     },
     {
       "id": "mhc",
@@ -393,7 +394,7 @@
           "date": "2026-01-12T22:00:39+00:00"
         }
       ],
-      "fetched": "2026-12-10T04:07:49+00:00",
+      "fetched": "2026-12-11T06:34:52+00:00",
       "ok": true
     },
     {
@@ -417,7 +418,7 @@
           "date": "2026-12-03T08:44:13+00:00"
         }
       ],
-      "fetched": "2026-12-10T04:07:49+00:00",
+      "fetched": "2026-12-11T06:34:52+00:00",
       "ok": true
     },
     {
@@ -441,7 +442,7 @@
           "date": "2026-09-16T04:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-10T04:07:49+00:00",
+      "fetched": "2026-12-11T06:34:52+00:00",
       "ok": true
     }
   ]
