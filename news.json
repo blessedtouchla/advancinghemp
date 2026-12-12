@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T06:34:52+00:00",
+  "updated": "2026-12-12T06:31:49+00:00",
   "sources": [
     {
       "id": "hempsupporter",
@@ -42,7 +42,7 @@
           "publisher": null
         }
       ],
-      "fetched": "2026-12-11T06:34:52+00:00",
+      "fetched": "2026-12-12T06:31:49+00:00",
       "ok": true
     },
     {
@@ -50,6 +50,20 @@
       "name": "Google News: “hempcrete”",
       "site": "https://news.google.com/search?q=hempcrete",
       "items": [
+        {
+          "title": "Hempcrete Mewshouse joins RIBA House of the Year 2026 finalists - https://www.facilitiesmanagement-now.com/",
+          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNZG0wN3NncHFCZXBvT0MyOWRzMGFNRWhNdXlMTU9QVjFLaDJoWEk5eFVMN3pvTl96b0RKbHVlOTAxMFd4QnRNSkVfUlhtNWdvVFVsS19vQnY2Wm96Yk1RVzRGd01ad3l4Y1g4TDVhYTZ0bC1yYm9uSkNZXzExQm8ydXJfV3dtOVpfNzkyQllmaWZnamxqQUZDdWdLNi1jTVhHTndjRnJReGFlWFUzeThGa1g2Z0RKb0pia3VfTVJKbjYydmk1VzRnb21mdmRfVW1rSEVoZ2wyblJfRzMzcWRvUFdOZzhTU2s1VmV4M2dleXlNNlB2VEkxVDZOZGZld0oxQ1B1eXZoQmZmQXJNY2kzd3U0VmVRWlN4WUg2WDJZZE1DRXFfUWFKZ0hkcTVuS3VMQTlHdlBMdzdVZjdaRTEwakU1SVc?oc=5",
+          "date": "2026-12-11T15:15:07+00:00",
+          "summary": "",
+          "publisher": "https://www.facilitiesmanagement-now.com/"
+        },
+        {
+          "title": "How much carbon reaches a hempcrete wall? An overview by engineer Gary Byrnes - Engineers Ireland",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMFBKejFDQ1JvbXRud2NHTnJzYVRqdVpBT21qZ0JFSmV3cmpiRl9HUWxMZkZnWVlOVTFVR0Q3VEZwSmZydjBXWDVOdk4yOVpjekp2SEZlSHZxLW9KZFJLWVdVbnpNZVp2ZHFVZ2lQUHlBWWNmN190MGRDVDAyMm1seG1fcWFXXzJ6cm5hT3NuTDRHdUlVcHVwZGhPTFdfMmtfQ1BndUpDMURWYTR3eHNWa3plMjU1bDFORWJJQ3ItUTZiUlFGVmNuZUM2aw?oc=5",
+          "date": "2026-12-11T09:28:50+00:00",
+          "summary": "",
+          "publisher": "Engineers Ireland"
+        },
         {
           "title": "Hempcrete Mewshouse Rises From Forest Gate Garage on RIBA House of the Year Shortlist - freeyork",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nbnRXZk9ELWFDSng1QjBpNjNCLWN0a192RFRUaDlZM1dDMVlTSXpkUWs5MXQ5VlNTZzlSMGtCc3F2eXpqckhOZF8ycVR4RWNjbDZDd2h5cHY3cEZpVEdTdlhzaEtUMnhMNmxtMmhB?oc=5",
@@ -67,26 +81,12 @@
         {
           "title": "The country’s first integrated hempcrete operation hits a roadblock as it explores new avenues for impact - The Architect’s Newspaper",
           "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUjB1MlM4V2JCZkh4X2RuRXdTdVI0T0Y4RHNvR0hmODR5ZnNBekpJOGtxc2dkWDE4NDdOdHlfTVE2djhfOHkwY3RJOXpjLUZOWUZMV0JJTHdEX2xkd2RtS0F1QU1YdEJzZzUzVm9uRktxOWxsTGNzNlhyOGs3d1ljRjRZQ1Q4ZlJ3MnRXdjVQeXh6eHMwSGE0OUpfMjQydzJ1VnlWMVdjNW94c241c18xdlFLTlVmeW5LbkhWSEhtSFQ2RkNqbm9wU2wxbTF5R05FRFhvbzRR?oc=5",
-          "date": "2026-12-03T20:57:58+00:00",
+          "date": "2026-12-03T08:00:00+00:00",
           "summary": "",
           "publisher": "The Architect’s Newspaper"
-        },
-        {
-          "title": "Community Comes Together to Build Hempcrete Home for White Earth Elder - The Circle News",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSF9lSHNCWXNVQUN1WnZkNEMxa01TOG00S2ptV3JpV3dlNlg4Qk5GWXhjbXF1Y2pTWHFmOFFJcmpWa2VhRC1WcHZLaDFPczBDRENqTVU4R2RPMi12ZzE5Nnc5Ql8xU013dnduaUh6U0NpN0FjVkt3RFdVOUNycGxxeUV3aGRUQVZnbjFMVDN1SUZ5YkloOXA3LXRKZDQyQQ?oc=5",
-          "date": "2026-12-02T09:55:31+00:00",
-          "summary": "",
-          "publisher": "The Circle News"
-        },
-        {
-          "title": "Le Grand Largue (Hempcrete House) - Canadian Architect",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MTExXRmNOV3BtZEpiY3gtYXVxLTFfVjUxUFI2QjlJQVVLUmRONzBkaWhXS2lHS1QxMklxTDNaOGdINlQ2eEx3NmtBS1JuUXA0eGJPRTQtZGFZQ3B1T192SEhZZjV2SlBuSGI0Ti12bw?oc=5",
-          "date": "2026-12-01T11:50:50+00:00",
-          "summary": "",
-          "publisher": "Canadian Architect"
         }
       ],
-      "fetched": "2026-12-11T06:34:52+00:00",
+      "fetched": "2026-12-12T06:31:49+00:00",
       "ok": true
     },
     {
@@ -192,7 +192,7 @@
           "date": "2026-10-29T16:53:21+00:00"
         }
       ],
-      "fetched": "2026-12-11T06:34:52+00:00",
+      "fetched": "2026-12-12T06:31:49+00:00",
       "ok": true
     },
     {
@@ -216,7 +216,7 @@
           "date": "2026-11-16T17:05:39+00:00"
         }
       ],
-      "fetched": "2026-12-11T06:34:52+00:00",
+      "fetched": "2026-12-12T06:31:49+00:00",
       "ok": true
     },
     {
@@ -240,7 +240,7 @@
           "date": "2023-07-24T13:50:58+00:00"
         }
       ],
-      "fetched": "2026-12-11T06:34:52+00:00",
+      "fetched": "2026-12-12T06:31:49+00:00",
       "ok": true
     },
     {
@@ -264,7 +264,7 @@
           "date": "2026-11-10T02:40:24+00:00"
         }
       ],
-      "fetched": "2026-12-11T06:34:52+00:00",
+      "fetched": "2026-12-12T06:31:49+00:00",
       "ok": true
     },
     {
@@ -288,7 +288,7 @@
           "date": "2025-06-23T00:40:46+00:00"
         }
       ],
-      "fetched": "2026-12-11T06:34:52+00:00",
+      "fetched": "2026-12-12T06:31:49+00:00",
       "ok": true
     },
     {
@@ -296,6 +296,11 @@
       "name": "Hemp Feed Coalition",
       "site": "https://hempfeedcoalition.org/",
       "items": [
+        {
+          "title": "Hemp Feed Coalition Applauds House Passage of Bipartisan Farm Bill, Urges Senate to Act Before Year End",
+          "link": "https://hempfeedcoalition.org/2026/12/11/hemp-feed-coalition-applauds-house-passage-of-bipartisan-farm-bill-urges-senate-to-act-before-year-end/",
+          "date": "2026-12-11T22:00:00+00:00"
+        },
         {
           "title": "Hemp Feed Coalition Announces Historic Approval of Hemp Seed Meal for Laying Hens in AAFCO Official Publication",
           "link": "https://hempfeedcoalition.org/2025/08/07/hemp-feed-coalition-announces-historic-approval-of-hemp-seed-meal-for-laying-hens-in-aafco-official-publication/",
@@ -305,14 +310,9 @@
           "title": "Hemp Seed Meal achieves monumental milestone through AAFCO and FDA-CVM",
           "link": "https://hempfeedcoalition.org/2024/08/13/hemp-seed-meal-achieves-monumental-milestone-through-aafco-and-fda-cvm/",
           "date": "2024-08-13T13:36:37+00:00"
-        },
-        {
-          "title": "Letter from HFC President – a Pivotal Moment in our Journey to Hemp Feed Approval",
-          "link": "https://hempfeedcoalition.org/2024/07/11/letter-from-hfc-president-a-pivotal-moment-in-our-journey-to-hemp-feed-approval/",
-          "date": "2024-07-11T14:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-11T06:34:52+00:00",
+      "fetched": "2026-12-12T06:31:49+00:00",
       "ok": true
     },
     {
@@ -336,7 +336,7 @@
           "date": "2026-10-06T15:29:02+00:00"
         }
       ],
-      "fetched": "2026-12-11T06:34:52+00:00",
+      "fetched": "2026-12-12T06:31:49+00:00",
       "ok": true
     },
     {
@@ -369,9 +369,8 @@
           "date": "2025-11-27T15:28:55+00:00"
         }
       ],
-      "fetched": "2026-12-10T04:07:49+00:00",
-      "ok": false,
-      "error": "HTTP Error 401: Unauthorized"
+      "fetched": "2026-12-12T06:31:49+00:00",
+      "ok": true
     },
     {
       "id": "mhc",
@@ -394,7 +393,7 @@
           "date": "2026-01-12T22:00:39+00:00"
         }
       ],
-      "fetched": "2026-12-11T06:34:52+00:00",
+      "fetched": "2026-12-12T06:31:49+00:00",
       "ok": true
     },
     {
@@ -418,7 +417,7 @@
           "date": "2026-12-03T08:44:13+00:00"
         }
       ],
-      "fetched": "2026-12-11T06:34:52+00:00",
+      "fetched": "2026-12-12T06:31:49+00:00",
       "ok": true
     },
     {
@@ -426,6 +425,11 @@
       "name": "House Agriculture Committee",
       "site": "https://agriculture.house.gov/",
       "items": [
+        {
+          "title": "Chairman Thompson Statement on Farm Bill Passage from the House of Representatives",
+          "link": "https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8304",
+          "date": "2026-12-11T05:00:00+00:00"
+        },
         {
           "title": "Chairman Thompson Statement on Farm Bill Commitment from House Leadership",
           "link": "https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8301",
@@ -435,14 +439,9 @@
           "title": "House and Senate Ag Committee Leaders Release Negotiated Farm Bill",
           "link": "https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8297",
           "date": "2026-12-06T05:00:00+00:00"
-        },
-        {
-          "title": "Chairman Thompson Statement on Advancement of Farm Bill from Senate Agriculture Committee",
-          "link": "https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8274",
-          "date": "2026-09-16T04:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-11T06:34:52+00:00",
+      "fetched": "2026-12-12T06:31:49+00:00",
       "ok": true
     }
   ]
