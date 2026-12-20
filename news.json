@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:36:50+00:00",
+  "updated": "2026-12-20T17:43:48+00:00",
   "sources": [
     {
       "id": "hempsupporter",
@@ -42,7 +42,7 @@
           "publisher": null
         }
       ],
-      "fetched": "2026-12-19T17:36:50+00:00",
+      "fetched": "2026-12-20T17:43:48+00:00",
       "ok": true
     },
     {
@@ -81,14 +81,13 @@
         {
           "title": "This Hempcrete Mewshouse in east London could be 2026’s house of the year - Wallpaper*",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZFNubEtIdUJBeS1KdFBJZU9NUm16QlZhbFMwRTBOQjlVMGJiQVJoQ2tYd19uNVJHLWFqLXR0dkxWQzJpWXRhaVp2a0pqUkhZN2Fhd05ieW9Pa0YwMmdXX3UxdWU3YnYzdVJXOEVabWFfSDQtNnVNWXZEcVZzRjVLNkY1Q2kyQVVJVy04TUxrZVd1WVNjTk5kbll2QjJUa1FIaFpERHgxSk80VUoyLXlkazFnUVctM2xuM0VlVFZ0aFZlUQ?oc=5",
-          "date": "2026-12-09T21:00:00+00:00",
+          "date": "2026-12-09T08:00:00+00:00",
           "summary": "",
           "publisher": "Wallpaper*"
         }
       ],
-      "fetched": "2026-12-18T18:05:25+00:00",
-      "ok": false,
-      "error": "HTTP Error 503: Service Unavailable"
+      "fetched": "2026-12-20T17:43:48+00:00",
+      "ok": true
     },
     {
       "id": "r-hempcrete",
@@ -193,7 +192,7 @@
           "date": "2026-10-29T16:53:21+00:00"
         }
       ],
-      "fetched": "2026-12-19T17:36:50+00:00",
+      "fetched": "2026-12-20T17:43:48+00:00",
       "ok": true
     },
     {
@@ -217,7 +216,7 @@
           "date": "2026-11-16T17:05:39+00:00"
         }
       ],
-      "fetched": "2026-12-19T17:36:50+00:00",
+      "fetched": "2026-12-20T17:43:48+00:00",
       "ok": true
     },
     {
@@ -241,7 +240,7 @@
           "date": "2023-07-24T13:50:58+00:00"
         }
       ],
-      "fetched": "2026-12-19T17:36:50+00:00",
+      "fetched": "2026-12-20T17:43:48+00:00",
       "ok": true
     },
     {
@@ -265,7 +264,7 @@
           "date": "2026-12-15T18:32:48+00:00"
         }
       ],
-      "fetched": "2026-12-19T17:36:50+00:00",
+      "fetched": "2026-12-20T17:43:48+00:00",
       "ok": true
     },
     {
@@ -289,7 +288,7 @@
           "date": "2025-06-23T00:40:46+00:00"
         }
       ],
-      "fetched": "2026-12-19T17:36:50+00:00",
+      "fetched": "2026-12-20T17:43:48+00:00",
       "ok": true
     },
     {
@@ -313,7 +312,7 @@
           "date": "2025-08-07T13:52:07+00:00"
         }
       ],
-      "fetched": "2026-12-19T17:36:50+00:00",
+      "fetched": "2026-12-20T17:43:48+00:00",
       "ok": true
     },
     {
@@ -337,7 +336,7 @@
           "date": "2026-10-06T15:29:02+00:00"
         }
       ],
-      "fetched": "2026-12-19T17:36:50+00:00",
+      "fetched": "2026-12-20T17:43:48+00:00",
       "ok": true
     },
     {
@@ -370,7 +369,7 @@
           "date": "2025-11-27T15:28:55+00:00"
         }
       ],
-      "fetched": "2026-12-19T17:36:50+00:00",
+      "fetched": "2026-12-20T17:43:48+00:00",
       "ok": true
     },
     {
@@ -394,7 +393,7 @@
           "date": "2026-01-12T22:00:39+00:00"
         }
       ],
-      "fetched": "2026-12-19T17:36:50+00:00",
+      "fetched": "2026-12-20T17:43:48+00:00",
       "ok": true
     },
     {
@@ -418,7 +417,7 @@
           "date": "2026-12-07T09:17:19+00:00"
         }
       ],
-      "fetched": "2026-12-19T17:36:50+00:00",
+      "fetched": "2026-12-20T17:43:48+00:00",
       "ok": true
     },
     {
@@ -442,7 +441,7 @@
           "date": "2026-12-09T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-19T17:36:50+00:00",
+      "fetched": "2026-12-20T17:43:48+00:00",
       "ok": true
     }
   ]
