@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:39:21+00:00",
+  "updated": "2026-12-22T19:54:16+00:00",
   "sources": [
     {
       "id": "hempsupporter",
@@ -42,7 +42,7 @@
           "publisher": null
         }
       ],
-      "fetched": "2026-12-21T21:39:21+00:00",
+      "fetched": "2026-12-22T19:54:16+00:00",
       "ok": true
     },
     {
@@ -50,6 +50,13 @@
       "name": "Google News: “hempcrete”",
       "site": "https://news.google.com/search?q=hempcrete",
       "items": [
+        {
+          "title": "Hempcrete House - Picture gallery 18 - Archilovers",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdjhuTjJoMDhpdkowcHh5UmRLUU9KRE5CdFYzbWxMQjRKVnkycjVmZ2c3N0NXOGwtNUVOTmJtR3E1cF83RlVYSnpESHI5S05QRVZZT1R5ZVJiMkxMWmNDSzRQWnZTN1JJdnRRMFB4YkRkYmswWEROaVRwRGdKS3pjRw?oc=5",
+          "date": "2026-12-21T06:23:14+00:00",
+          "summary": "",
+          "publisher": "Archilovers"
+        },
         {
           "title": "Hempcrete community kitchen is among projects the University of New South Wales - Dezeen",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0NnTml1aW9Eb19mVW9PVEFZMWtHUDhudEpwMzlmVGxnRWVXaEdsNU91WGJhdTJpcVlLTkF2OXdoMFZOLUYweS14ZDBzY1dfeVF5WmNwR0JLdVJaSV9lNDhIcm1COTJsWTBta0xERFpDb1pFVEZQSlpFaEJfcklhc2xRUjZNSk5oZlhkM1JwNFhJZDZIazRxUQ?oc=5",
@@ -77,16 +84,9 @@
           "date": "2026-12-10T08:00:00+00:00",
           "summary": "",
           "publisher": "Engineers Ireland"
-        },
-        {
-          "title": "This Hempcrete Mewshouse in east London could be 2026’s house of the year - Wallpaper*",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZFNubEtIdUJBeS1KdFBJZU9NUm16QlZhbFMwRTBOQjlVMGJiQVJoQ2tYd19uNVJHLWFqLXR0dkxWQzJpWXRhaVp2a0pqUkhZN2Fhd05ieW9Pa0YwMmdXX3UxdWU3YnYzdVJXOEVabWFfSDQtNnVNWXZEcVZzRjVLNkY1Q2kyQVVJVy04TUxrZVd1WVNjTk5kbll2QjJUa1FIaFpERHgxSk80VUoyLXlkazFnUVctM2xuM0VlVFZ0aFZlUQ?oc=5",
-          "date": "2026-12-09T08:00:00+00:00",
-          "summary": "",
-          "publisher": "Wallpaper*"
         }
       ],
-      "fetched": "2026-12-21T21:39:21+00:00",
+      "fetched": "2026-12-22T19:54:16+00:00",
       "ok": true
     },
     {
@@ -192,7 +192,7 @@
           "date": "2026-11-19T20:45:20+00:00"
         }
       ],
-      "fetched": "2026-12-21T21:39:21+00:00",
+      "fetched": "2026-12-22T19:54:16+00:00",
       "ok": true
     },
     {
@@ -200,6 +200,11 @@
       "name": "U.S. Hemp Building Association",
       "site": "https://www.ushempbuilding.org/",
       "items": [
+        {
+          "title": "2026 State of the Association: A Letter from President Shawn Ledig",
+          "link": "https://www.ushempbuilding.org/post/2026-state-of-the-association-a-letter-from-president-shawn-ledig",
+          "date": "2026-12-22T06:00:00+00:00"
+        },
         {
           "title": "Builder Spotlight: Scott McStacy Built the Wall, Then Took Hemp Lime to the Statehouse",
           "link": "https://www.ushempbuilding.org/post/builder-spotlight-scott-mcstacy-built-the-wall-then-took-hemp-lime-to-the-statehouse",
@@ -209,14 +214,9 @@
           "title": "A Season of Gratitude",
           "link": "https://www.ushempbuilding.org/post/a-season-of-gratitude",
           "date": "2026-11-25T00:33:13+00:00"
-        },
-        {
-          "title": "Builder Spotlight: Keith and Katie Bien Financed It, Insured It, and Built It in Hemp",
-          "link": "https://www.ushempbuilding.org/post/builder-spotlight-keith-and-katie-bien-financed-it-insured-it-and-built-it-in-hemp",
-          "date": "2026-11-16T17:05:39+00:00"
         }
       ],
-      "fetched": "2026-12-21T21:39:21+00:00",
+      "fetched": "2026-12-22T19:54:16+00:00",
       "ok": true
     },
     {
@@ -240,7 +240,7 @@
           "date": "2023-07-24T13:50:58+00:00"
         }
       ],
-      "fetched": "2026-12-21T21:39:21+00:00",
+      "fetched": "2026-12-22T19:54:16+00:00",
       "ok": true
     },
     {
@@ -264,7 +264,7 @@
           "date": "2026-12-15T18:32:48+00:00"
         }
       ],
-      "fetched": "2026-12-21T21:39:21+00:00",
+      "fetched": "2026-12-22T19:54:16+00:00",
       "ok": true
     },
     {
@@ -288,7 +288,7 @@
           "date": "2025-06-23T00:40:46+00:00"
         }
       ],
-      "fetched": "2026-12-21T21:39:21+00:00",
+      "fetched": "2026-12-22T19:54:16+00:00",
       "ok": true
     },
     {
@@ -312,7 +312,7 @@
           "date": "2025-08-07T13:52:07+00:00"
         }
       ],
-      "fetched": "2026-12-21T21:39:21+00:00",
+      "fetched": "2026-12-22T19:54:16+00:00",
       "ok": true
     },
     {
@@ -337,7 +337,8 @@
         }
       ],
       "fetched": "2026-12-21T21:39:21+00:00",
-      "ok": true
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "ihi",
@@ -369,7 +370,7 @@
           "date": "2025-11-27T15:28:55+00:00"
         }
       ],
-      "fetched": "2026-12-21T21:39:21+00:00",
+      "fetched": "2026-12-22T19:54:16+00:00",
       "ok": true
     },
     {
@@ -393,7 +394,7 @@
           "date": "2026-01-12T22:00:39+00:00"
         }
       ],
-      "fetched": "2026-12-21T21:39:21+00:00",
+      "fetched": "2026-12-22T19:54:16+00:00",
       "ok": true
     },
     {
@@ -417,7 +418,7 @@
           "date": "2026-12-07T09:17:19+00:00"
         }
       ],
-      "fetched": "2026-12-21T21:39:21+00:00",
+      "fetched": "2026-12-22T19:54:16+00:00",
       "ok": true
     },
     {
@@ -441,7 +442,7 @@
           "date": "2026-12-09T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-21T21:39:21+00:00",
+      "fetched": "2026-12-22T19:54:16+00:00",
       "ok": true
     }
   ]
