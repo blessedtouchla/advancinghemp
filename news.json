@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:34:44+00:00",
+  "updated": "2026-12-24T19:30:11+00:00",
   "sources": [
     {
       "id": "hempsupporter",
@@ -42,7 +42,7 @@
           "publisher": null
         }
       ],
-      "fetched": "2026-12-23T19:34:44+00:00",
+      "fetched": "2026-12-24T19:30:11+00:00",
       "ok": true
     },
     {
@@ -86,7 +86,7 @@
           "publisher": "Engineers Ireland"
         }
       ],
-      "fetched": "2026-12-23T19:34:44+00:00",
+      "fetched": "2026-12-24T19:30:11+00:00",
       "ok": true
     },
     {
@@ -127,7 +127,7 @@
       ],
       "fetched": "2026-11-16T22:52:33+00:00",
       "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "r-hemp",
@@ -167,7 +167,7 @@
       ],
       "fetched": "2026-11-16T22:52:33+00:00",
       "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "orgs": [
@@ -192,7 +192,7 @@
           "date": "2026-11-19T20:45:20+00:00"
         }
       ],
-      "fetched": "2026-12-23T19:34:44+00:00",
+      "fetched": "2026-12-24T19:30:11+00:00",
       "ok": true
     },
     {
@@ -216,7 +216,7 @@
           "date": "2026-11-25T00:33:13+00:00"
         }
       ],
-      "fetched": "2026-12-23T19:34:44+00:00",
+      "fetched": "2026-12-24T19:30:11+00:00",
       "ok": true
     },
     {
@@ -240,7 +240,7 @@
           "date": "2023-07-24T13:50:58+00:00"
         }
       ],
-      "fetched": "2026-12-23T19:34:44+00:00",
+      "fetched": "2026-12-24T19:30:11+00:00",
       "ok": true
     },
     {
@@ -264,7 +264,7 @@
           "date": "2026-12-15T18:32:48+00:00"
         }
       ],
-      "fetched": "2026-12-23T19:34:44+00:00",
+      "fetched": "2026-12-24T19:30:11+00:00",
       "ok": true
     },
     {
@@ -288,7 +288,7 @@
           "date": "2025-06-23T00:40:46+00:00"
         }
       ],
-      "fetched": "2026-12-23T19:34:44+00:00",
+      "fetched": "2026-12-24T19:30:11+00:00",
       "ok": true
     },
     {
@@ -312,7 +312,7 @@
           "date": "2025-08-07T13:52:07+00:00"
         }
       ],
-      "fetched": "2026-12-23T19:34:44+00:00",
+      "fetched": "2026-12-24T19:30:11+00:00",
       "ok": true
     },
     {
@@ -370,7 +370,7 @@
           "date": "2025-11-27T15:28:55+00:00"
         }
       ],
-      "fetched": "2026-12-23T19:34:44+00:00",
+      "fetched": "2026-12-24T19:30:11+00:00",
       "ok": true
     },
     {
@@ -394,7 +394,7 @@
           "date": "2026-01-12T22:00:39+00:00"
         }
       ],
-      "fetched": "2026-12-23T19:34:44+00:00",
+      "fetched": "2026-12-24T19:30:11+00:00",
       "ok": true
     },
     {
@@ -402,6 +402,11 @@
       "name": "HempToday",
       "site": "https://hemptoday.net/",
       "items": [
+        {
+          "title": "Chinese group eyes hemp fiber investment in Brazil’s cotton-growing Mato Grosso state",
+          "link": "https://hemptoday.net/chinese-group-eyes-hemp-fiber-investment-in-brazils-cotton-growing-mato-grosso-state/",
+          "date": "2026-12-24T06:33:23+00:00"
+        },
         {
           "title": "South Korea boosts first-year funding for Andong’s medical hemp expansion in 2027",
           "link": "https://hemptoday.net/south-korea-boosts-first-year-funding-for-andongs-medical-hemp-expansion-in-2027/",
@@ -411,14 +416,9 @@
           "title": "Poland’s Kombinat Konopny earns first quarterly profit as sales of hemp textiles surge",
           "link": "https://hemptoday.net/polands-kombinat-konopny-earns-first-quarterly-profit-as-sales-of-hemp-textiles-surge/",
           "date": "2026-12-08T13:17:00+00:00"
-        },
-        {
-          "title": "Despite challenges, EU emerges as likely world leader in growing hemp for fiber",
-          "link": "https://hemptoday.net/despite-challenges-eu-emerges-as-likely-world-leader-in-growing-hemp-for-fiber/",
-          "date": "2026-12-07T09:17:19+00:00"
         }
       ],
-      "fetched": "2026-12-23T19:34:44+00:00",
+      "fetched": "2026-12-24T19:30:11+00:00",
       "ok": true
     },
     {
@@ -426,6 +426,11 @@
       "name": "House Agriculture Committee",
       "site": "https://agriculture.house.gov/",
       "items": [
+        {
+          "title": "Chairman Thompson Celebrates Signing of 2026 Farm Bill",
+          "link": "https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8309",
+          "date": "2026-12-23T05:00:00+00:00"
+        },
         {
           "title": "Chairman Thompson Celebrates Senate Farm Bill Passage",
           "link": "https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8308",
@@ -435,14 +440,9 @@
           "title": "Chairman Thompson Statement on Farm Bill Passage from the House of Representatives",
           "link": "https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8304",
           "date": "2026-12-11T05:00:00+00:00"
-        },
-        {
-          "title": "Chairman Thompson Statement on Farm Bill Commitment from House Leadership",
-          "link": "https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8301",
-          "date": "2026-12-09T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-23T19:34:44+00:00",
+      "fetched": "2026-12-24T19:30:11+00:00",
       "ok": true
     }
   ]
