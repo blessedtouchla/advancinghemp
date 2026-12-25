@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:30:11+00:00",
+  "updated": "2026-12-25T19:17:44+00:00",
   "sources": [
     {
       "id": "hempsupporter",
@@ -42,7 +42,7 @@
           "publisher": null
         }
       ],
-      "fetched": "2026-12-24T19:30:11+00:00",
+      "fetched": "2026-12-25T19:17:44+00:00",
       "ok": true
     },
     {
@@ -50,13 +50,6 @@
       "name": "Google News: “hempcrete”",
       "site": "https://news.google.com/search?q=hempcrete",
       "items": [
-        {
-          "title": "Hempcrete House - Picture gallery 18 - Archilovers",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdjhuTjJoMDhpdkowcHh5UmRLUU9KRE5CdFYzbWxMQjRKVnkycjVmZ2c3N0NXOGwtNUVOTmJtR3E1cF83RlVYSnpESHI5S05QRVZZT1R5ZVJiMkxMWmNDSzRQWnZTN1JJdnRRMFB4YkRkYmswWEROaVRwRGdKS3pjRw?oc=5",
-          "date": "2026-12-21T06:23:14+00:00",
-          "summary": "",
-          "publisher": "Archilovers"
-        },
         {
           "title": "Hempcrete community kitchen is among projects the University of New South Wales - Dezeen",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0NnTml1aW9Eb19mVW9PVEFZMWtHUDhudEpwMzlmVGxnRWVXaEdsNU91WGJhdTJpcVlLTkF2OXdoMFZOLUYweS14ZDBzY1dfeVF5WmNwR0JLdVJaSV9lNDhIcm1COTJsWTBta0xERFpDb1pFVEZQSlpFaEJfcklhc2xRUjZNSk5oZlhkM1JwNFhJZDZIazRxUQ?oc=5",
@@ -72,21 +65,28 @@
           "publisher": "The Architects’ Journal"
         },
         {
-          "title": "Hempcrete Mewshouse Rises From Forest Gate Garage on RIBA House of the Year Shortlist - freeyork",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nbnRXZk9ELWFDSng1QjBpNjNCLWN0a192RFRUaDlZM1dDMVlTSXpkUWs5MXQ5VlNTZzlSMGtCc3F2eXpqckhOZF8ycVR4RWNjbDZDd2h5cHY3cEZpVEdTdlhzaEtUMnhMNmxtMmhB?oc=5",
-          "date": "2026-12-10T08:00:00+00:00",
-          "summary": "",
-          "publisher": "freeyork"
-        },
-        {
           "title": "How much carbon reaches a hempcrete wall? An overview by engineer Gary Byrnes - Engineers Ireland",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMFBKejFDQ1JvbXRud2NHTnJzYVRqdVpBT21qZ0JFSmV3cmpiRl9HUWxMZkZnWVlOVTFVR0Q3VEZwSmZydjBXWDVOdk4yOVpjekp2SEZlSHZxLW9KZFJLWVdVbnpNZVp2ZHFVZ2lQUHlBWWNmN190MGRDVDAyMm1seG1fcWFXXzJ6cm5hT3NuTDRHdUlVcHVwZGhPTFdfMmtfQ1BndUpDMURWYTR3eHNWa3plMjU1bDFORWJJQ3ItUTZiUlFGVmNuZUM2aw?oc=5",
           "date": "2026-12-10T08:00:00+00:00",
           "summary": "",
           "publisher": "Engineers Ireland"
+        },
+        {
+          "title": "Experimental London self-build shortlisted for RIBA House of the Year 2026 - RIBA",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMDVfVnRLNVhSMF9Eb0JiNTlDa2xBT3JLWW1TOGFLejd2Nkowek1iMG1wRWU1b25CRTJUTThOMVFxNFdhcl9lY3RYSFdQam1RTEppakFCV2lNY1VPX0JScjY3cGhYLTMzWWJxVzdjQ0lhODlGNnAzSmh1Y09xYXJtSFhFRTJWX0liWFlHdVJCOG9BcmxkWFdOdVJ2Y1drWmdwNjlr?oc=5",
+          "date": "2026-12-09T22:01:00+00:00",
+          "summary": "",
+          "publisher": "RIBA"
+        },
+        {
+          "title": "This Hempcrete Mewshouse in east London could be 2026’s house of the year - Wallpaper*",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZFNubEtIdUJBeS1KdFBJZU9NUm16QlZhbFMwRTBOQjlVMGJiQVJoQ2tYd19uNVJHLWFqLXR0dkxWQzJpWXRhaVp2a0pqUkhZN2Fhd05ieW9Pa0YwMmdXX3UxdWU3YnYzdVJXOEVabWFfSDQtNnVNWXZEcVZzRjVLNkY1Q2kyQVVJVy04TUxrZVd1WVNjTk5kbll2QjJUa1FIaFpERHgxSk80VUoyLXlkazFnUVctM2xuM0VlVFZ0aFZlUQ?oc=5",
+          "date": "2026-12-09T08:00:00+00:00",
+          "summary": "",
+          "publisher": "Wallpaper*"
         }
       ],
-      "fetched": "2026-12-24T19:30:11+00:00",
+      "fetched": "2026-12-25T19:17:44+00:00",
       "ok": true
     },
     {
@@ -127,7 +127,7 @@
       ],
       "fetched": "2026-11-16T22:52:33+00:00",
       "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "id": "r-hemp",
@@ -167,7 +167,7 @@
       ],
       "fetched": "2026-11-16T22:52:33+00:00",
       "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "error": "HTTP Error 404: Not Found"
     }
   ],
   "orgs": [
@@ -192,7 +192,7 @@
           "date": "2026-11-19T20:45:20+00:00"
         }
       ],
-      "fetched": "2026-12-24T19:30:11+00:00",
+      "fetched": "2026-12-25T19:17:44+00:00",
       "ok": true
     },
     {
@@ -216,7 +216,7 @@
           "date": "2026-11-25T00:33:13+00:00"
         }
       ],
-      "fetched": "2026-12-24T19:30:11+00:00",
+      "fetched": "2026-12-25T19:17:44+00:00",
       "ok": true
     },
     {
@@ -240,7 +240,7 @@
           "date": "2023-07-24T13:50:58+00:00"
         }
       ],
-      "fetched": "2026-12-24T19:30:11+00:00",
+      "fetched": "2026-12-25T19:17:44+00:00",
       "ok": true
     },
     {
@@ -264,7 +264,7 @@
           "date": "2026-12-15T18:32:48+00:00"
         }
       ],
-      "fetched": "2026-12-24T19:30:11+00:00",
+      "fetched": "2026-12-25T19:17:44+00:00",
       "ok": true
     },
     {
@@ -288,7 +288,7 @@
           "date": "2025-06-23T00:40:46+00:00"
         }
       ],
-      "fetched": "2026-12-24T19:30:11+00:00",
+      "fetched": "2026-12-25T19:17:44+00:00",
       "ok": true
     },
     {
@@ -312,7 +312,7 @@
           "date": "2025-08-07T13:52:07+00:00"
         }
       ],
-      "fetched": "2026-12-24T19:30:11+00:00",
+      "fetched": "2026-12-25T19:17:44+00:00",
       "ok": true
     },
     {
@@ -370,7 +370,7 @@
           "date": "2025-11-27T15:28:55+00:00"
         }
       ],
-      "fetched": "2026-12-24T19:30:11+00:00",
+      "fetched": "2026-12-25T19:17:44+00:00",
       "ok": true
     },
     {
@@ -394,7 +394,7 @@
           "date": "2026-01-12T22:00:39+00:00"
         }
       ],
-      "fetched": "2026-12-24T19:30:11+00:00",
+      "fetched": "2026-12-25T19:17:44+00:00",
       "ok": true
     },
     {
@@ -418,7 +418,7 @@
           "date": "2026-12-08T13:17:00+00:00"
         }
       ],
-      "fetched": "2026-12-24T19:30:11+00:00",
+      "fetched": "2026-12-25T19:17:44+00:00",
       "ok": true
     },
     {
@@ -442,7 +442,7 @@
           "date": "2026-12-11T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-24T19:30:11+00:00",
+      "fetched": "2026-12-25T19:17:44+00:00",
       "ok": true
     }
   ]
