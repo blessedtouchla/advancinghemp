@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T20:13:39+00:00",
+  "updated": "2026-12-31T20:30:47+00:00",
   "sources": [
     {
       "id": "hempsupporter",
@@ -42,7 +42,7 @@
           "publisher": null
         }
       ],
-      "fetched": "2026-12-30T20:13:39+00:00",
+      "fetched": "2026-12-31T20:30:47+00:00",
       "ok": true
     },
     {
@@ -86,7 +86,7 @@
           "publisher": "RIBA"
         }
       ],
-      "fetched": "2026-12-30T20:13:39+00:00",
+      "fetched": "2026-12-31T20:30:47+00:00",
       "ok": true
     },
     {
@@ -127,7 +127,7 @@
       ],
       "fetched": "2026-11-16T22:52:33+00:00",
       "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "id": "r-hemp",
@@ -192,7 +192,7 @@
           "date": "2026-11-19T20:45:20+00:00"
         }
       ],
-      "fetched": "2026-12-30T20:13:39+00:00",
+      "fetched": "2026-12-31T20:30:47+00:00",
       "ok": true
     },
     {
@@ -200,6 +200,11 @@
       "name": "U.S. Hemp Building Association",
       "site": "https://www.ushempbuilding.org/",
       "items": [
+        {
+          "title": "Happy New Year from the U.S. Hemp Building Association",
+          "link": "https://www.ushempbuilding.org/post/happy-new-year-2027",
+          "date": "2026-12-31T16:00:12+00:00"
+        },
         {
           "title": "2026 State of the Association: A Letter from President Shawn Ledig",
           "link": "https://www.ushempbuilding.org/post/2026-state-of-the-association-a-letter-from-president-shawn-ledig",
@@ -209,14 +214,9 @@
           "title": "Builder Spotlight: Scott McStacy Built the Wall, Then Took Hemp Lime to the Statehouse",
           "link": "https://www.ushempbuilding.org/post/builder-spotlight-scott-mcstacy-built-the-wall-then-took-hemp-lime-to-the-statehouse",
           "date": "2026-11-30T14:42:59+00:00"
-        },
-        {
-          "title": "A Season of Gratitude",
-          "link": "https://www.ushempbuilding.org/post/a-season-of-gratitude",
-          "date": "2026-11-25T00:33:13+00:00"
         }
       ],
-      "fetched": "2026-12-30T20:13:39+00:00",
+      "fetched": "2026-12-31T20:30:47+00:00",
       "ok": true
     },
     {
@@ -240,7 +240,7 @@
           "date": "2023-07-24T13:50:58+00:00"
         }
       ],
-      "fetched": "2026-12-30T20:13:39+00:00",
+      "fetched": "2026-12-31T20:30:47+00:00",
       "ok": true
     },
     {
@@ -264,7 +264,7 @@
           "date": "2026-12-15T18:32:48+00:00"
         }
       ],
-      "fetched": "2026-12-30T20:13:39+00:00",
+      "fetched": "2026-12-31T20:30:47+00:00",
       "ok": true
     },
     {
@@ -288,7 +288,7 @@
           "date": "2025-06-23T00:40:46+00:00"
         }
       ],
-      "fetched": "2026-12-30T20:13:39+00:00",
+      "fetched": "2026-12-31T20:30:47+00:00",
       "ok": true
     },
     {
@@ -312,7 +312,7 @@
           "date": "2025-08-07T13:52:07+00:00"
         }
       ],
-      "fetched": "2026-12-30T20:13:39+00:00",
+      "fetched": "2026-12-31T20:30:47+00:00",
       "ok": true
     },
     {
@@ -370,7 +370,7 @@
           "date": "2025-11-27T15:28:55+00:00"
         }
       ],
-      "fetched": "2026-12-30T20:13:39+00:00",
+      "fetched": "2026-12-31T20:30:47+00:00",
       "ok": true
     },
     {
@@ -394,7 +394,7 @@
           "date": "2026-01-12T22:00:39+00:00"
         }
       ],
-      "fetched": "2026-12-30T20:13:39+00:00",
+      "fetched": "2026-12-31T20:30:47+00:00",
       "ok": true
     },
     {
@@ -402,6 +402,11 @@
       "name": "HempToday",
       "site": "https://hemptoday.net/",
       "items": [
+        {
+          "title": "Year in Review: Public, private investors back hemp fiber processing projects",
+          "link": "https://hemptoday.net/year-in-review-public-private-investors-back-hemp-fiber-processing-projects/",
+          "date": "2026-12-31T07:11:55+00:00"
+        },
         {
           "title": "Year in Review: Asia moves slowly toward commercial hemp as licensing delays persist",
           "link": "https://hemptoday.net/year-in-review-asia-moves-slowly-toward-commercial-hemp-as-licensing-delays-persist/",
@@ -411,14 +416,9 @@
           "title": "Year in Review: Africa joins the global race to develop industrial hemp",
           "link": "https://hemptoday.net/05year-in-review-africa-joins-the-global-race-to-develop-industrial-hemp/",
           "date": "2026-12-28T09:50:17+00:00"
-        },
-        {
-          "title": "Chinese group eyes hemp fiber investment in Brazil’s cotton-growing Mato Grosso state",
-          "link": "https://hemptoday.net/chinese-group-eyes-hemp-fiber-investment-in-brazils-cotton-growing-mato-grosso-state/",
-          "date": "2026-12-24T06:33:23+00:00"
         }
       ],
-      "fetched": "2026-12-30T20:13:39+00:00",
+      "fetched": "2026-12-31T20:30:47+00:00",
       "ok": true
     },
     {
@@ -442,7 +442,7 @@
           "date": "2026-12-11T05:00:00+00:00"
         }
       ],
-      "fetched": "2026-12-30T20:13:39+00:00",
+      "fetched": "2026-12-31T20:30:47+00:00",
       "ok": true
     }
   ]
